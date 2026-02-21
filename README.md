@@ -1,3 +1,74 @@
+# 🧠 Online Quiz System (Full Stack MERN)
+
+A full-stack Online Quiz Application built using React, Node.js, Express, and MongoDB.
+
+This project supports:
+
+- User Registration & Login (JWT Authentication)
+- Admin Role Access
+- Create Quiz (Admin only)
+- View All Quizzes
+- Attempt Quiz
+- Delete Quiz (Admin only)
+
+---
+
+## 🚀 Tech Stack
+
+Frontend:
+- React + TypeScript
+- Axios
+- React Router DOM
+
+Backend:
+- Node.js
+- Express.js
+- MongoDB + Mongoose
+- JWT Authentication
+- bcryptjs
+- CORS
+- dotenv
+
+Database:
+- MongoDB Atlas
+
+---
+
+## 📁 Folder Structure
+
+backend/
+│
+├── config/
+│   └── db.js
+├── controllers/
+│   ├── authController.js
+│   └── quizController.js
+├── middleware/
+│   ├── authMiddleware.js
+│   └── adminMiddleware.js
+├── models/
+│   ├── User.js
+│   └── Quiz.js
+├── routes/
+│   ├── authRoutes.js
+│   └── quizRoutes.js
+├── .env
+└── server.js
+
+frontend/
+│
+├── src/
+│   ├── pages/
+│   ├── components/
+│   ├── services/
+│   └── App.tsx
+└── main.tsx
+
+---
+
+## ⚙️ Installation Guide
+
+### 1️⃣ Clone Repository
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
