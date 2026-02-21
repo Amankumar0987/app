@@ -185,7 +185,7 @@ Wrong MONGO_URI in .env
 
 ✅ Correct format:
 
-mongodb+srv://username:password@cluster.mongodb.net/quizDB
+mongodb+srv://username:password@cluster.mongodb
 
 Also check:
 
